@@ -1,0 +1,24 @@
+.root { -fx-font-family: "Segoe UI", "Arial"; -fx-font-size: 13px; }
+.page-title { -fx-font-size: 25px; -fx-font-weight: bold; }
+.muted { -fx-text-fill: -color-fg-muted; }
+.surface, .kpi, .task-card, .calendar-day { -fx-background-color: -color-bg-default; -fx-background-radius: 12; -fx-border-radius: 12; -fx-border-color: -color-border-default; -fx-padding: 16; }
+.sidebar, .topbar { -fx-background-color: -color-bg-default; -fx-border-color: -color-border-default; -fx-border-width: 0 1 1 0; }
+.sidebar .button { -fx-alignment: center-left; -fx-padding: 10 12; }
+.kpi { -fx-min-width: 190; }
+.kanban-column { -fx-padding: 16; -fx-background-color: -color-bg-subtle; -fx-background-radius: 14; }
+.column-title, .card-title { -fx-font-weight: bold; -fx-font-size: 14px; }
+.task-card { -fx-cursor: hand; }
+.task-card:hover { -fx-border-color: #818cf8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 12, 0, 0, 3); }
+.badge, .tag { -fx-padding: 3 9; -fx-background-radius: 20; -fx-font-size: 11px; -fx-font-weight: bold; }
+.badge { -fx-background-color: -color-bg-subtle; }
+.tag { -fx-background-color: -color-bg-subtle; }
+.low { -fx-text-fill: #3f9e77; }
+.medium { -fx-text-fill: #608fea; }
+.high, .due-soon { -fx-text-fill: #d78a20; }
+.urgent, .overdue { -fx-text-fill: #e05b60; }
+.table-row-cell:overdue .table-cell { -fx-text-fill: #e05b60; }
+.selected-day { -fx-border-color: #818cf8; -fx-border-width: 2; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.button { -fx-cursor: hand; }
+.chart { -fx-min-height: 300; }
+.dialog-form { -fx-padding: 26; -fx-spacing: 14; }
