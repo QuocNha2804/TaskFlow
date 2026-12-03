@@ -1,0 +1,5 @@
+# Copy to db.properties at project root. Never commit real credentials.
+db.url=jdbc:mariadb://localhost:3306/taskflow
+db.username=taskflow
+db.password=change_me
+db.poolSize=5
