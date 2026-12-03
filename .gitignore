@@ -36,3 +36,8 @@ build/
 
 ### Mac OS ###
 .DS_Store
+db.properties
+src/main/resources/db.properties
+logs/
+*.log
+.m2-cache/
