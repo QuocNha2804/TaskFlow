@@ -1,2 +1,63 @@
-.root { -fx-background-color: #161b26; }
-.accent { -fx-background-color: #818cf8; -fx-text-fill: #101321; }
+.root {
+    -tf-bg: #0b1120;
+    -tf-surface: #151e32;
+    -tf-surface-subtle: #111827;
+    -tf-sidebar: #0f172a;
+    -tf-topbar: #0f172a;
+    -tf-col-bg: #111b2e;
+    -tf-col-border: rgba(148, 163, 184, 0.14);
+    -tf-border: rgba(148, 163, 184, 0.16);
+    -tf-border-strong: rgba(148, 163, 184, 0.28);
+    -tf-text: #f1f5f9;
+    -tf-text-muted: #94a3b8;
+    -tf-accent: #818cf8;
+    -tf-accent-2: #a78bfa;
+    -tf-accent-soft: rgba(129, 140, 248, 0.16);
+    -tf-accent-border: rgba(129, 140, 248, 0.42);
+    -tf-hover: rgba(148, 163, 184, 0.10);
+    -tf-input-bg: #0f172a;
+    -tf-track: rgba(148, 163, 184, 0.18);
+    -tf-thumb: rgba(148, 163, 184, 0.28);
+    -tf-thumb-hover: rgba(148, 163, 184, 0.45);
+
+    -fx-background-color: -tf-bg;
+}
+
+.auth-root {
+    -fx-background-color: linear-gradient(to bottom right, #0b1120, #111827 55%, #1e1b4b);
+}
+
+.topbar {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 12, 0, 0, 2);
+}
+
+.surface,
+.kpi,
+.filter-bar {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.32), 16, 0, 0, 4);
+}
+
+.auth-card {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.55), 36, 0, 0, 12);
+}
+
+.task-card {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.32), 10, 0, 0, 2);
+}
+
+.task-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(129, 140, 248, 0.28), 16, 0, 0, 5);
+}
+
+.accent,
+.btn-primary {
+    -fx-background-color: linear-gradient(to right, #6366f1, #8b5cf6);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.35), 12, 0, 0, 3);
+}
+
+.accent:hover,
+.btn-primary:hover {
+    -fx-background-color: linear-gradient(to right, #818cf8, #a78bfa);
+    -fx-effect: dropshadow(gaussian, rgba(129, 140, 248, 0.45), 16, 0, 0, 4);
+}
